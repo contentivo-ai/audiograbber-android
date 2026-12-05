@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AudioGrabber</string>
+    <string name="tile_label">Record audio</string>
+    <string name="channel_name">Recording and transcription</string>
+    <string name="need_audio_permission">AudioGrabber needs the audio permission to record what is playing.</string>
+    <string name="capture_declined">Recording was not started.</string>
+</resources>

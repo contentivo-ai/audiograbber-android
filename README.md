@@ -36,7 +36,7 @@ Tap a recording to read the transcript, tap a timestamp to play from there, and 
 
 | Setting | Choices |
 |---|---|
-| Transcript quality | Fast, Balanced (default), Accurate. Each downloads its own speech model once. |
+| Transcript quality | Fast (about 105 MB), Balanced (default, about 160 MB), Accurate (about 375 MB). Each downloads its own speech model once. |
 | Language spoken | English by default. Auto-detect is available but can guess wrong on short clips. |
 | Transcribe automatically | On by default. Turn it off to transcribe only when you tap **Transcribe**. |
 

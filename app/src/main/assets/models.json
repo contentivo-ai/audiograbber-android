@@ -6,7 +6,7 @@
     {
       "id": "tiny",
       "label": "Fast",
-      "description": "Quickest, least accurate. Smallest download.",
+      "description": "Quickest, least accurate. About 105 MB download.",
       "encoderUrl": "https://huggingface.co/csukuangfj/sherpa-onnx-whisper-tiny/resolve/main/tiny-encoder.int8.onnx",
       "decoderUrl": "https://huggingface.co/csukuangfj/sherpa-onnx-whisper-tiny/resolve/main/tiny-decoder.int8.onnx",
       "tokensUrl": "https://huggingface.co/csukuangfj/sherpa-onnx-whisper-tiny/resolve/main/tiny-tokens.txt"
@@ -14,7 +14,7 @@
     {
       "id": "base",
       "label": "Balanced",
-      "description": "Good for most clips.",
+      "description": "Good for most clips. About 160 MB download.",
       "encoderUrl": "https://huggingface.co/csukuangfj/sherpa-onnx-whisper-base/resolve/main/base-encoder.int8.onnx",
       "decoderUrl": "https://huggingface.co/csukuangfj/sherpa-onnx-whisper-base/resolve/main/base-decoder.int8.onnx",
       "tokensUrl": "https://huggingface.co/csukuangfj/sherpa-onnx-whisper-base/resolve/main/base-tokens.txt"
@@ -22,7 +22,7 @@
     {
       "id": "small",
       "label": "Accurate",
-      "description": "Best results, slowest. Largest download.",
+      "description": "Best results, slowest. About 375 MB download.",
       "encoderUrl": "https://huggingface.co/csukuangfj/sherpa-onnx-whisper-small/resolve/main/small-encoder.int8.onnx",
       "decoderUrl": "https://huggingface.co/csukuangfj/sherpa-onnx-whisper-small/resolve/main/small-decoder.int8.onnx",
       "tokensUrl": "https://huggingface.co/csukuangfj/sherpa-onnx-whisper-small/resolve/main/small-tokens.txt"
